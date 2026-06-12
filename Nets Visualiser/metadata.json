@@ -1,0 +1,6 @@
+{
+  "name": "Cube Net Visualizer",
+  "description": "An interactive tool to visualize and animate the 11 nets of a cube folding into 3D. Select different nets, drag to rotate the view, and fold/unfold to see how they form a cube.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
